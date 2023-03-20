@@ -14,7 +14,7 @@ Refer to [@codecowboydotio](https://github.com/codecowboydotio)'s thoughts on wh
 
 [pre-commit.ci](https://pre-commit.ci) looks interesting because:
 - it can be configured with a YAML file in the repository
-- hooks can be installed on repository pull and installed easily for developers
+- hooks can be in repository pull and installed easily for developers
 - ability to use webhooks for CI to run in cloud via Github Actions  **_(NOTE: need to investigate effectiveness of this as likely too late in workflow for secrets scanning, but may be useful for linters to speed up developer push)_**
 
 ### project governance
