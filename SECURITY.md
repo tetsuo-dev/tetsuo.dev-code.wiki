@@ -1,4 +1,4 @@
-# Setting sensible security defaults for the project and code
+# Sensible security defaults for the project and code
 
 Listing a set of brainstorming ideas on a page.
 
@@ -8,7 +8,7 @@ Listing a set of brainstorming ideas on a page.
 - REDUCE pipeline runtime and run via webhooks and external to build pipeline
 - reduce friction as opposed to add steps in workflow for developer
 
-### pre-commit hooks
+## pre-commit hooks
 
 Refer to [@codecowboydotio](https://github.com/codecowboydotio)'s thoughts on what [makes sense to include in pre-commit hooks](https://codecowboy.io/development/security_pipeline/)
 
@@ -17,7 +17,7 @@ Refer to [@codecowboydotio](https://github.com/codecowboydotio)'s thoughts on wh
 - hooks can be in repository pull and installed easily for developers
 - ability to use webhooks for CI to run in cloud via Github Actions  **_(NOTE: need to investigate effectiveness of this as likely too late in workflow for secrets scanning, but may be useful for linters to speed up developer push)_**
 
-### project governance
+## project governance
 
 OpenSSF provides some [very helpful tools for projects](https://raw.githubusercontent.com/ossf/Diagrammers-Society/main/drawings/ossf-vision.png):
 
@@ -26,7 +26,7 @@ OpenSSF provides some [very helpful tools for projects](https://raw.githubuserco
 - badge for [OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/en) which are a set of requirements to work through during project
 - badge for a [scorecard for security based on checks](https://securityscorecards.dev/#the-checks)
 
-### traceability
+## traceability
 
 - sbom
   - create a spdx file using [syft](https://github.com/anchore/syft)
